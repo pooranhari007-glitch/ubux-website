@@ -173,8 +173,16 @@ ul {
   font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.03em;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
   color: #111827;
+}
+
+.hero-tagline {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--green-dark);
+  margin-bottom: 20px;
+  letter-spacing: 0.02em;
 }
 
 .hero-sub {
@@ -182,6 +190,36 @@ ul {
   color: var(--text-muted);
   margin-bottom: 32px;
   max-width: 480px;
+}
+
+.company-section {
+  padding: 80px 0;
+  background: var(--bg);
+}
+
+.company-content {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.company-content h2 {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+.company-content .hero-tagline {
+  margin-bottom: 28px;
+}
+
+.company-content p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  line-height: 1.7;
 }
 
 .app-buttons {
@@ -686,6 +724,14 @@ ul {
   transform: translateY(-1px);
 }
 
+.btn-green {
+  background: var(--green);
+}
+
+.btn-green:hover {
+  background: var(--green-dark);
+}
+
 .btn-outline {
   background: transparent;
   color: var(--blue);
@@ -766,20 +812,21 @@ ul {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
-  gap: 40px;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+  gap: 32px;
   margin-bottom: 40px;
 }
 
 .footer .logo {
-  margin-bottom: 12px;
+  margin-bottom: 0;
   display: inline-block;
+  color: #fff;
+  font-size: 2rem;
 }
 
-.footer-brand p {
+.footer-links span {
   font-size: 0.9rem;
-  line-height: 1.6;
-  max-width: 280px;
+  display: block;
 }
 
 .footer h4 {
@@ -824,7 +871,7 @@ ul {
   }
 
   .footer-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
   }
 }
 
