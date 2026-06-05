@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="400">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <!-- Cafe background -->
+  <rect x="40" y="60" width="520" height="300" rx="16" fill="#FEF3C7" opacity="0.5"/>
+  <rect x="80" y="100" width="200" height="120" rx="8" fill="#D97706" opacity="0.2"/>
+  <rect x="320" y="80" width="180" height="200" rx="8" fill="#92400E" opacity="0.15"/>
+  <!-- Counter -->
+  <rect x="60" y="280" width="480" height="60" rx="8" fill="#78350F" opacity="0.3"/>
+  <!-- Person silhouette -->
+  <circle cx="300" cy="180" r="50" fill="#FBBF24"/>
+  <ellipse cx="300" cy="310" rx="70" ry="90" fill="#2563EB"/>
+  <!-- Smile -->
+  <path d="M280 190 Q300 210 320 190" stroke="#92400E" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="285" cy="172" r="5" fill="#92400E"/>
+  <circle cx="315" cy="172" r="5" fill="#92400E"/>
+  <!-- Decorative elements -->
+  <rect x="100" y="140" width="30" height="50" rx="4" fill="#10B981" opacity="0.6"/>
+  <rect x="140" y="150" width="30" height="40" rx="4" fill="#10B981" opacity="0.4"/>
+  <circle cx="450" cy="150" r="25" fill="#F59E0B" opacity="0.5"/>
+  <text x="300" y="370" text-anchor="middle" fill="#6B7280" font-family="Inter, sans-serif" font-size="13">Your local business partner</text>
+</svg>

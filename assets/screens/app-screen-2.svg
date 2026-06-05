@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" fill="none">
+  <rect width="390" height="844" fill="#F8FAFC"/>
+  <rect width="390" height="44" fill="#2563EB"/>
+  <text x="24" y="28" fill="white" font-family="Inter, sans-serif" font-size="14" font-weight="600">9:41</text>
+  <text x="280" y="28" fill="white" font-family="Inter, sans-serif" font-size="12">Nearby</text>
+  <!-- Search bar -->
+  <rect x="24" y="60" width="342" height="44" rx="22" fill="white" stroke="#E5E7EB"/>
+  <text x="52" y="87" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="14">Search businesses...</text>
+  <!-- Map placeholder -->
+  <rect x="24" y="120" width="342" height="200" rx="12" fill="#E0F2FE"/>
+  <circle cx="120" cy="200" r="8" fill="#2563EB"/>
+  <circle cx="200" cy="180" r="8" fill="#10B981"/>
+  <circle cx="280" cy="230" r="8" fill="#2563EB"/>
+  <circle cx="160" cy="260" r="8" fill="#F59E0B"/>
+  <text x="130" y="250" fill="#6B7280" font-family="Inter, sans-serif" font-size="12">Map View</text>
+  <!-- Business list -->
+  <text x="24" y="350" fill="#111827" font-family="Inter, sans-serif" font-size="16" font-weight="700">Nearby Businesses</text>
+  <rect x="24" y="368" width="342" height="72" rx="10" fill="white" stroke="#E5E7EB"/>
+  <rect x="36" y="380" width="48" height="48" rx="8" fill="#D1FAE5"/>
+  <text x="96" y="400" fill="#111827" font-family="Inter, sans-serif" font-size="14" font-weight="600">Sunrise Café</text>
+  <text x="96" y="418" fill="#6B7280" font-family="Inter, sans-serif" font-size="11">0.3 mi · Coffee &amp; Pastries</text>
+  <text x="300" y="408" fill="#10B981" font-family="Inter, sans-serif" font-size="11" font-weight="600">2x pts</text>
+  <rect x="24" y="452" width="342" height="72" rx="10" fill="white" stroke="#E5E7EB"/>
+  <rect x="36" y="464" width="48" height="48" rx="8" fill="#DBEAFE"/>
+  <text x="96" y="484" fill="#111827" font-family="Inter, sans-serif" font-size="14" font-weight="600">Green Market</text>
+  <text x="96" y="502" fill="#6B7280" font-family="Inter, sans-serif" font-size="11">0.8 mi · Grocery</text>
+  <text x="300" y="492" fill="#10B981" font-family="Inter, sans-serif" font-size="11" font-weight="600">Offer</text>
+  <rect x="24" y="536" width="342" height="72" rx="10" fill="white" stroke="#E5E7EB"/>
+  <rect x="36" y="548" width="48" height="48" rx="8" fill="#FEF3C7"/>
+  <text x="96" y="568" fill="#111827" font-family="Inter, sans-serif" font-size="14" font-weight="600">Pizza Palace</text>
+  <text x="96" y="586" fill="#6B7280" font-family="Inter, sans-serif" font-size="11">1.2 mi · Restaurant</text>
+  <text x="300" y="576" fill="#10B981" font-family="Inter, sans-serif" font-size="11" font-weight="600">Free item</text>
+  <rect x="24" y="620" width="342" height="72" rx="10" fill="white" stroke="#E5E7EB"/>
+  <rect x="36" y="632" width="48" height="48" rx="8" fill="#FCE7F3"/>
+  <text x="96" y="652" fill="#111827" font-family="Inter, sans-serif" font-size="14" font-weight="600">Style Studio</text>
+  <text x="96" y="670" fill="#6B7280" font-family="Inter, sans-serif" font-size="11">1.5 mi · Retail</text>
+  <text x="300" y="660" fill="#10B981" font-family="Inter, sans-serif" font-size="11" font-weight="600">15% off</text>
+  <rect x="0" y="780" width="390" height="64" fill="white" stroke="#E5E7EB"/>
+  <text x="50" y="820" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="10">Home</text>
+  <text x="130" y="820" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="10">Rewards</text>
+  <text x="210" y="820" fill="#2563EB" font-family="Inter, sans-serif" font-size="10" font-weight="600">Map</text>
+  <text x="290" y="820" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="10">Profile</text>
+</svg>
